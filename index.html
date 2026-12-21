@@ -3,7 +3,9 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Vishva M — AI & Full-Stack Engineer</title>
+<meta name="theme-color" content="#090f1e"/>
+<meta name="description" content="Portfolio of Vishva M — fresher seeking AI Engineer opportunities in Generative AI, AI automation, workflow engineering, RAG, AI agents and MLOps."/>
+<title>Vishva M | Fresher AI Engineer · GenAI, Automation & Workflows</title>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -336,6 +338,70 @@ footer{border-top:1px solid var(--border);padding:2rem 5vw;display:flex;justify-
 }
 
 /* ===== NAME VIBRATION restored via .glitch class on hero-name (see original glitch1/glitch2 keyframes above) ===== */
+
+/* =============================================================
+   V2 EDITORIAL GLASS SYSTEM — keeps the original dark/amber identity
+   ============================================================= */
+:root{
+ --glass-surface:rgba(24,34,56,.56);
+ --glass-panel:rgba(29,39,64,.68);
+ --glass-line:rgba(202,216,241,.14);
+ --glass-shine:rgba(255,255,255,.08);
+ --glass-amber:rgba(255,192,71,.22);
+}
+body{background:linear-gradient(135deg,#060b18 0%,#0c1328 55%,#080c1a 100%)}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+ background:radial-gradient(ellipse 43% 40% at 10% 20%,rgba(240,165,0,.06),transparent 75%),radial-gradient(ellipse 40% 38% at 94% 62%,rgba(0,212,255,.065),transparent 75%)}
+nav{background:rgba(9,16,32,.64);border-bottom-color:rgba(255,255,255,.11);-webkit-backdrop-filter:blur(24px) saturate(145%);backdrop-filter:blur(24px) saturate(145%)}
+nav.scrolled{background:rgba(9,16,32,.84);box-shadow:0 14px 55px rgba(0,0,0,.18)}
+.hero{isolation:isolate}
+.hero::after{content:"";position:absolute;pointer-events:none;inset:8% -18% auto auto;width:min(65vw,830px);height:min(65vw,830px);border-radius:50%;z-index:0;
+ background:conic-gradient(from 30deg,transparent,rgba(240,165,0,.085),transparent 42%,rgba(0,212,255,.075),transparent 75%);filter:blur(35px);animation:haloTurn 30s linear infinite}
+@keyframes haloTurn{to{transform:rotate(360deg)}}
+.hero-grid-bg{opacity:.65;background-size:70px 70px;animation:gridGlide 22s linear infinite}
+@keyframes gridGlide{to{background-position:70px 70px}}
+.hero-inner{max-width:1240px;margin:auto}
+.hero-name{font-size:clamp(3.1rem,6vw,5.2rem);letter-spacing:-.045em;line-height:1.02}
+.hero-desc{font-size:1rem;max-width:620px;color:#a3adc2}
+.hero-photo-ring{filter:drop-shadow(0 0 26px rgba(240,165,0,.085))}
+.hero-stats{gap:1rem}
+.stat-item{padding:14px 18px;border:1px solid var(--glass-line);background:rgba(25,34,54,.37);border-radius:16px;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);min-width:116px}
+.stat-divider{display:none}
+.about-card,.tl-content,.project-card,.research-card,.ach-card,.contact-link,
+.form-input,.form-textarea{background:var(--glass-surface);border:1px solid var(--glass-line);-webkit-backdrop-filter:blur(18px) saturate(135%);backdrop-filter:blur(18px) saturate(135%);box-shadow:inset 0 1px 0 var(--glass-shine),0 18px 50px rgba(0,0,0,.12)}
+.about-card,.tl-content,.research-card{border-radius:20px}
+.project-card{border-radius:23px;isolation:isolate;min-height:350px}
+.project-card::after{border-radius:23px}
+.project-card::before{left:0;right:0}
+.project-card:hover,.tl-item:hover .tl-content,.research-card:hover,.ach-card:hover{background:var(--glass-panel);box-shadow:0 24px 60px rgba(0,0,0,.25),0 0 28px rgba(240,165,0,.055);border-color:rgba(240,165,0,.36)}
+.featured-project{background:linear-gradient(148deg,rgba(78,63,38,.46),rgba(24,36,63,.68) 60%,rgba(0,212,255,.055));border-color:rgba(240,165,0,.30)}
+.featured-project .project-badge{color:#f8d18b;border-color:rgba(240,165,0,.43)}
+.featured-project .project-icon{font-size:1.45rem;color:var(--amber);background:rgba(240,165,0,.12)}
+#about,#experience,#projects,#research,#achievements,#contact{overflow:clip}
+#about,#projects,#achievements{background:linear-gradient(130deg,rgba(12,20,39,.78),rgba(17,24,44,.84))}
+#experience,#research,#contact{background:linear-gradient(160deg,rgba(7,13,28,.82),rgba(13,23,44,.7))}
+#about::before,#projects::before,#contact::before{content:"";position:absolute;pointer-events:none;inset:0;opacity:.44;
+ background:radial-gradient(ellipse 46% 26% at 100% 1%,rgba(240,165,0,.12),transparent 85%),radial-gradient(ellipse 35% 30% at 0% 100%,rgba(0,212,255,.1),transparent 85%)}
+.section-label{letter-spacing:.18em}
+.section-title{letter-spacing:-.035em}
+.stack-tag,.tag{border-radius:999px;background:rgba(255,255,255,.038);border-color:rgba(255,255,255,.10)}
+.proj-link,.btn-outline{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.16);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.btn-primary,.nav-cta,.form-btn{box-shadow:0 12px 25px rgba(240,165,0,.16)}
+.form-input,.form-textarea{width:100%;background:rgba(15,25,45,.8);border-radius:12px;color:#f0f3f8}
+.form-input:focus-visible,.form-textarea:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offset:4px}
+.form-feedback{color:#a8b5c9;font-size:.78rem;line-height:1.55;margin-top:.75rem}
+.project-card:focus-within{border-color:rgba(240,165,0,.50)}
+/* Scroll in a breathable fashion; keep interactions subtle. */
+.stagger-child{transition-duration:.68s}
+@media (hover:hover) and (pointer:fine){.project-card:hover{transform:translateY(-5px)}.ach-card:hover{transform:translateY(-4px)}}
+@media (hover:none){.cursor-dot,.cursor-ring,.cursor-glow{display:none!important}}
+@media (max-width:900px){.hero-inner{gap:2.2rem}.hero{padding-top:110px}.project-card{min-height:auto}}
+@media (max-width:768px){.hamburger{background:transparent;border:0;padding:8px;align-items:stretch;justify-content:center}.mobile-menu{box-shadow:0 18px 44px rgba(0,0,0,.35)}.hero{padding-top:112px}.hero-name{font-size:clamp(2.8rem,10vw,4rem)}.hero-stats{gap:.55rem}.stat-item{min-width:90px;padding:11px}.stat-num{font-size:1.35rem}.hero-photo-wrap{margin-top:0}.projects-grid{grid-template-columns:1fr}.project-card{padding:1.4rem}.research-card{padding:1.35rem}}
+@media (max-width:450px){.hero-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.hero-btns>*{max-width:100%}.contact-wrapper{gap:2rem}}
+@supports not ((backdrop-filter:blur(2px)) or (-webkit-backdrop-filter:blur(2px))){.about-card,.tl-content,.project-card,.research-card,.ach-card,.contact-link{background:rgba(20,30,50,.95)}}
+@media(prefers-reduced-motion:reduce){.hero::after,.hero-grid-bg{animation:none!important}.reveal,.reveal-left,.reveal-right,.stagger-child{opacity:1!important;filter:none!important;transform:none!important}.cursor-dot,.cursor-ring,.cursor-glow,.star-canvas{display:none!important}}
+
 </style>
 </head>
 <body>
@@ -365,7 +431,7 @@ footer{border-top:1px solid var(--border);padding:2rem 5vw;display:flex;justify-
     <li><a href="#contact">Contact</a></li>
   </ul>
   <a href="mailto:vishvajames1@gmail.com" class="nav-cta">Hire Me ↗</a>
-  <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+  <button type="button" class="hamburger" aria-label="Toggle navigation menu" aria-controls="mobileMenu" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></div>
 </nav>
 <div class="mobile-menu" id="mobileMenu">
   <a href="#about" onclick="closeMenu()">About</a>
@@ -380,10 +446,10 @@ footer{border-top:1px solid var(--border);padding:2rem 5vw;display:flex;justify-
   <div class="hero-bg-orb orb2"></div>
   <div class="hero-inner">
     <div class="hero-left">
-      <div class="hero-eyebrow"><div class="hero-eyebrow-dot"></div>Available for Internships · Madurai, India</div>
+      <div class="hero-eyebrow"><div class="hero-eyebrow-dot"></div>Fresher · Seeking AI Engineer Opportunities · Open to Internships & Full-Time</div>
       <h1 class="hero-name glitch" data-text="Vishva M">Vishva <span class="hero-name-line2">M</span></h1>
       <div class="hero-roles"><span id="typed-text"></span><span class="cursor-blink"></span></div>
-      <p class="hero-desc">Final-year B.Tech AI &amp; Data Science student targeting AI Engineer roles focused on LLM systems, RAG architectures, and MLOps. I build deployed products, publish research, and lead teams — from agentic RAG pipelines powering national hackathons to full-stack platforms used by entire institutions.</p>
+      <p class="hero-desc">I am a fresher and final-year B.Tech AI &amp; Data Science student actively seeking AI Engineer internships and entry-level full-time roles. I build practical solutions with Generative AI, AI agents, automation, intelligent workflows, RAG, and MLOps — including deployed Django applications, AI-powered client automation, and retrieval-based systems.</p>
       <div class="hero-stats">
         <div class="stat-item">
           <div class="stat-num"><span id="cnt1">0</span>+</div>
@@ -427,16 +493,16 @@ footer{border-top:1px solid var(--border);padding:2rem 5vw;display:flex;justify-
       </div>
       <div class="hero-socials-rail">
         <div class="rail-line"></div>
-        <a href="https://github.com/Vishvaleon" target="_blank" class="rail-link" title="GitHub">
+        <a href="https://github.com/Vishvaleon" target="_blank" rel="noopener noreferrer" class="rail-link" title="GitHub">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
         </a>
-        <a href="https://www.linkedin.com/in/vishva17/" target="_blank" class="rail-link" title="LinkedIn">
+        <a href="https://www.linkedin.com/in/vishva17/" target="_blank" rel="noopener noreferrer" class="rail-link" title="LinkedIn">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
         </a>
-        <a href="https://leetcode.com/u/zeo17/" target="_blank" class="rail-link" title="LeetCode">
+        <a href="https://leetcode.com/u/zeo17/" target="_blank" rel="noopener noreferrer" class="rail-link" title="LeetCode">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/></svg>
         </a>
-        <a href="https://www.behance.net/gallery/192780411/Beatnook/modules/1090550999" target="_blank" class="rail-link" title="Behance">
+        <a href="https://www.behance.net/gallery/192780411/Beatnook/modules/1090550999" target="_blank" rel="noopener noreferrer" class="rail-link" title="Behance">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M22 7h-7V5h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14H15.97c.13 3.211 3.483 3.312 4.588 2.029H23.7zm-7.251-2h3.852c-.021-1.167-.76-1.989-1.882-1.989-1.188 0-1.877.836-1.97 1.989zM8 17.511V7h4.917c2.08 0 3.876.705 3.876 2.855 0 1.116-.619 1.917-1.59 2.33 1.288.369 2.011 1.329 2.011 2.648 0 2.373-1.937 3.678-4.438 3.678H8zm2.143-6.1h2.375c1.003 0 1.788-.396 1.788-1.46 0-1.065-.698-1.395-1.788-1.395H10.14v2.855zm0 4.14h2.59c1.228 0 2.082-.513 2.082-1.685 0-1.065-.727-1.685-2.082-1.685H10.14v3.37z"/></svg>
         </a>
         <div class="rail-line"></div>
@@ -511,12 +577,20 @@ footer{border-top:1px solid var(--border);padding:2rem 5vw;display:flex;justify-
     <p class="section-sub">Real code. Real deployment. Real impact.</p>
   </div>
   <div class="projects-grid">
-    <div class="project-card stagger-child tilt-card"><div class="project-header"><div class="project-icon">🔁</div><span class="project-badge">🛠️ Ongoing · Final-Year</span></div><div class="project-name">Autonomous MLOps Platform</div><div class="project-desc">Closed-loop, self-retraining LLM pipeline for a support-ticket classifier: production feedback capture, automated data pipelines, LoRA fine-tuning, and challenger-vs-champion evaluation gating with auto-deploy and rollback. Serving as Model &amp; Evaluation lead on a 3-member team over a compressed 12-week timeline; designed an adversarial promotion-gate test that injects corrupted feedback data to prove the gate blocks a regressed model from shipping.</div><div class="project-divider"></div><div class="project-stack"><span class="stack-tag">FastAPI</span><span class="stack-tag">Docker</span><span class="stack-tag">MLflow</span><span class="stack-tag">HuggingFace</span><span class="stack-tag">LoRA</span><span class="stack-tag">Weights &amp; Biases</span><span class="stack-tag">CI/CD</span></div><div class="project-links"><a href="https://github.com/Vishvaleon" target="_blank" class="proj-link">⚡ GitHub</a></div></div>
-    <div class="project-card stagger-child tilt-card"><div class="project-header"><div class="project-icon">📄</div><span class="project-badge">🚀 Deployed</span></div><div class="project-name">MemoDoc</div><div class="project-desc">Institutional event report generator deployed at SRM Madurai. 250+ reports, zero manual formatting. Led a 5-member agile team; cut generation time from ~2 hours to under 5 minutes. Role-based JWT auth, 30-sheet structured exports.</div><div class="project-divider"></div><div class="project-stack"><span class="stack-tag">React.js</span><span class="stack-tag">Django</span><span class="stack-tag">MongoDB Atlas</span><span class="stack-tag">JWT</span><span class="stack-tag">jsPDF</span><span class="stack-tag">Netlify</span><span class="stack-tag">Render</span></div><div class="project-links"><a href="https://github.com/Vishvaleon" target="_blank" class="proj-link">⚡ GitHub</a></div></div>
-    <div class="project-card stagger-child tilt-card"><div class="project-header"><div class="project-icon">🏥</div><span class="project-badge">⚡ IIT KGP Hackathon</span></div><div class="project-name">MediQuery</div><div class="project-desc">Agentic clinical RAG system built at The Arch: RAG and Agentic AI Hackathon, IIT Kharagpur (Healthcare Track), as team lead directing a 3-member team. 6-node LangGraph pipeline (planner, retriever, grader, rewriter, generator, confidence scorer) over 36 WHO/NIH reference documents — took evaluation pass rate from 2/8 to 7/8 queries, validated with a 20-query adversarial stress test (75% pass rate).</div><div class="project-divider"></div><div class="project-stack"><span class="stack-tag">LangGraph</span><span class="stack-tag">Ollama</span><span class="stack-tag">LLaMA3</span><span class="stack-tag">FAISS</span><span class="stack-tag">S-PubMedBert</span><span class="stack-tag">Streamlit</span></div><div class="project-links"><a href="https://github.com/Vishvaleon" target="_blank" class="proj-link">⚡ GitHub</a></div></div>
-    <div class="project-card stagger-child tilt-card"><div class="project-header"><div class="project-icon">🔍</div><span class="project-badge">Multi-Modal</span></div><div class="project-name">Misinformation Detection</div><div class="project-desc">Multi-modal fake news detection covering text, images, and video. Fine-tuned HuggingFace transformer; integrated OpenCV visual consistency checks for image/video misinformation signals.</div><div class="project-divider"></div><div class="project-stack"><span class="stack-tag">Python</span><span class="stack-tag">scikit-learn</span><span class="stack-tag">HuggingFace</span><span class="stack-tag">OpenCV</span><span class="stack-tag">NLP</span></div><div class="project-links"><a href="https://github.com/Vishvaleon" target="_blank" class="proj-link">⚡ GitHub</a></div></div>
-    <div class="project-card stagger-child tilt-card"><div class="project-header"><div class="project-icon">💬</div><span class="project-badge">Offline AI</span></div><div class="project-name">AI Chatbot &amp; Translator</div><div class="project-desc">Fully offline conversational AI and multi-language translator powered by locally hosted LLM via LM Studio. Context-aware prompt templates improved coherence by ~35% vs zero-shot baseline.</div><div class="project-divider"></div><div class="project-stack"><span class="stack-tag">Python</span><span class="stack-tag">LM Studio</span><span class="stack-tag">LLaMA</span><span class="stack-tag">Mistral</span><span class="stack-tag">Prompt Engineering</span></div><div class="project-links"><a href="https://github.com/Vishvaleon" target="_blank" class="proj-link">⚡ GitHub</a></div></div>
-    <div class="project-card stagger-child tilt-card"><div class="project-header"><div class="project-icon">🎵</div><span class="project-badge">UI/UX · Behance</span></div><div class="project-name">Beatnook</div><div class="project-desc">End-to-end UI/UX design for a music streaming platform. Focus on user engagement, accessibility, and visual hierarchy. Full case study published on Behance.</div><div class="project-divider"></div><div class="project-stack"><span class="stack-tag">Figma</span><span class="stack-tag">UI/UX</span><span class="stack-tag">Prototyping</span><span class="stack-tag">Case Study</span></div><div class="project-links"><a href="https://www.behance.net/gallery/192780411/Beatnook/modules/1090550999" target="_blank" class="proj-link">🎨 View on Behance</a></div></div>
+      <div class="project-card stagger-child tilt-card featured-project">
+        <div class="project-header"><div class="project-icon" aria-hidden="true">✦</div><span class="project-badge">● Live · Production</span></div>
+        <div class="project-name">AETHRIVO — AI Client Automation Platform</div>
+        <div class="project-desc">Production client-intake website with a Django/PostgreSQL backend, dedicated automation worker, n8n orchestration, structured Google Gemini requirement analysis, and automated Gmail acknowledgements and owner notifications. Authenticated callbacks track enquiry and job states; the redesigned frontend uses responsive glassmorphism and motion.</div>
+        <div class="project-divider"></div>
+        <div class="project-stack"><span class="stack-tag">Django</span><span class="stack-tag">PostgreSQL</span><span class="stack-tag">n8n</span><span class="stack-tag">Gemini</span><span class="stack-tag">Docker</span><span class="stack-tag">Railway</span></div>
+        <div class="project-links"><a class="proj-link" href="https://univi-client-platform-production.up.railway.app/" target="_blank" rel="noopener noreferrer">↗ Live Website</a><a class="proj-link" href="https://github.com/Vishvaleon/univi-client-platform" target="_blank" rel="noopener noreferrer">⌘ Source Code</a></div>
+      </div>
+    <div class="project-card stagger-child tilt-card"><div class="project-header"><div class="project-icon">🔁</div><span class="project-badge">🛠️ Ongoing · Final-Year</span></div><div class="project-name">Autonomous MLOps Platform</div><div class="project-desc">Closed-loop, self-retraining LLM pipeline for a support-ticket classifier: production feedback capture, automated data pipelines, LoRA fine-tuning, and challenger-vs-champion evaluation gating with auto-deploy and rollback. Serving as Model &amp; Evaluation lead on a 3-member team over a compressed 12-week timeline; designed an adversarial promotion-gate test that injects corrupted feedback data to prove the gate blocks a regressed model from shipping.</div><div class="project-divider"></div><div class="project-stack"><span class="stack-tag">FastAPI</span><span class="stack-tag">Docker</span><span class="stack-tag">MLflow</span><span class="stack-tag">HuggingFace</span><span class="stack-tag">LoRA</span><span class="stack-tag">Weights &amp; Biases</span><span class="stack-tag">CI/CD</span></div><div class="project-links"><a href="https://github.com/Vishvaleon" target="_blank" rel="noopener noreferrer" class="proj-link">⚡ GitHub</a></div></div>
+    <div class="project-card stagger-child tilt-card"><div class="project-header"><div class="project-icon">📄</div><span class="project-badge">🚀 Deployed</span></div><div class="project-name">MemoDoc</div><div class="project-desc">Institutional event report generator deployed at SRM Madurai. 250+ reports, zero manual formatting. Led a 5-member agile team; cut generation time from ~2 hours to under 5 minutes. Role-based JWT auth, 30-sheet structured exports.</div><div class="project-divider"></div><div class="project-stack"><span class="stack-tag">React.js</span><span class="stack-tag">Django</span><span class="stack-tag">MongoDB Atlas</span><span class="stack-tag">JWT</span><span class="stack-tag">jsPDF</span><span class="stack-tag">Netlify</span><span class="stack-tag">Render</span></div><div class="project-links"><a href="https://github.com/Vishvaleon" target="_blank" rel="noopener noreferrer" class="proj-link">⚡ GitHub</a></div></div>
+    <div class="project-card stagger-child tilt-card"><div class="project-header"><div class="project-icon">🏥</div><span class="project-badge">⚡ IIT KGP Hackathon</span></div><div class="project-name">MediQuery</div><div class="project-desc">Agentic clinical RAG system built at The Arch: RAG and Agentic AI Hackathon, IIT Kharagpur (Healthcare Track), as team lead directing a 3-member team. 6-node LangGraph pipeline (planner, retriever, grader, rewriter, generator, confidence scorer) over 36 WHO/NIH reference documents — took evaluation pass rate from 2/8 to 7/8 queries, validated with a 20-query adversarial stress test (75% pass rate).</div><div class="project-divider"></div><div class="project-stack"><span class="stack-tag">LangGraph</span><span class="stack-tag">Ollama</span><span class="stack-tag">LLaMA3</span><span class="stack-tag">FAISS</span><span class="stack-tag">S-PubMedBert</span><span class="stack-tag">Streamlit</span></div><div class="project-links"><a href="https://github.com/Vishvaleon" target="_blank" rel="noopener noreferrer" class="proj-link">⚡ GitHub</a></div></div>
+    <div class="project-card stagger-child tilt-card"><div class="project-header"><div class="project-icon">🔍</div><span class="project-badge">Multi-Modal</span></div><div class="project-name">Misinformation Detection</div><div class="project-desc">Multi-modal fake news detection covering text, images, and video. Fine-tuned HuggingFace transformer; integrated OpenCV visual consistency checks for image/video misinformation signals.</div><div class="project-divider"></div><div class="project-stack"><span class="stack-tag">Python</span><span class="stack-tag">scikit-learn</span><span class="stack-tag">HuggingFace</span><span class="stack-tag">OpenCV</span><span class="stack-tag">NLP</span></div><div class="project-links"><a href="https://github.com/Vishvaleon" target="_blank" rel="noopener noreferrer" class="proj-link">⚡ GitHub</a></div></div>
+    <div class="project-card stagger-child tilt-card"><div class="project-header"><div class="project-icon">💬</div><span class="project-badge">Offline AI</span></div><div class="project-name">AI Chatbot &amp; Translator</div><div class="project-desc">Fully offline conversational AI and multi-language translator powered by locally hosted LLM via LM Studio. Context-aware prompt templates improved coherence by ~35% vs zero-shot baseline.</div><div class="project-divider"></div><div class="project-stack"><span class="stack-tag">Python</span><span class="stack-tag">LM Studio</span><span class="stack-tag">LLaMA</span><span class="stack-tag">Mistral</span><span class="stack-tag">Prompt Engineering</span></div><div class="project-links"><a href="https://github.com/Vishvaleon" target="_blank" rel="noopener noreferrer" class="proj-link">⚡ GitHub</a></div></div>
+    <div class="project-card stagger-child tilt-card"><div class="project-header"><div class="project-icon">🎵</div><span class="project-badge">UI/UX · Behance</span></div><div class="project-name">Beatnook</div><div class="project-desc">End-to-end UI/UX design for a music streaming platform. Focus on user engagement, accessibility, and visual hierarchy. Full case study published on Behance.</div><div class="project-divider"></div><div class="project-stack"><span class="stack-tag">Figma</span><span class="stack-tag">UI/UX</span><span class="stack-tag">Prototyping</span><span class="stack-tag">Case Study</span></div><div class="project-links"><a href="https://www.behance.net/gallery/192780411/Beatnook/modules/1090550999" target="_blank" rel="noopener noreferrer" class="proj-link">🎨 View on Behance</a></div></div>
   </div>
 </section>
 <section id="research">
@@ -552,17 +626,17 @@ footer{border-top:1px solid var(--border);padding:2rem 5vw;display:flex;justify-
   <div class="reveal">
     <div class="section-label">06 — Contact</div>
     <h2 class="section-title">Let's Build Together</h2>
-    <p class="section-sub">Open to AI Engineer internships, research collaborations, and hackathon teams.</p>
+    <p class="section-sub">Fresher seeking AI Engineer internships and entry-level roles in Generative AI, AI automation, intelligent workflows, and LLM applications.</p>
   </div>
   <div class="contact-wrapper">
     <div class="contact-info reveal-left">
       <h3>Get In Touch</h3>
-      <p>I'm actively seeking AI Engineer internship and full-time roles building and shipping production LLM/ML systems. If you're building something impactful — or want someone who ships real products — let's talk.</p>
+      <p>I'm a fresher actively seeking AI Engineer internships and entry-level full-time opportunities. My focus areas are Generative AI, AI agents, workflow automation, RAG applications, and MLOps. I'm ready to contribute to teams building useful, reliable AI-powered products.</p>
       <div class="contact-links">
         <a href="mailto:vishvajames1@gmail.com" class="contact-link"><div class="contact-link-icon">✉️</div><div><div class="contact-link-label">Email</div><div class="contact-link-text">vishvajames1@gmail.com</div></div></a>
         <a href="tel:+917010053431" class="contact-link"><div class="contact-link-icon">📱</div><div><div class="contact-link-label">Phone</div><div class="contact-link-text">+91-7010053431</div></div></a>
-        <a href="https://www.linkedin.com/in/vishva17/" target="_blank" class="contact-link"><div class="contact-link-icon">💼</div><div><div class="contact-link-label">LinkedIn</div><div class="contact-link-text">linkedin.com/in/vishva17</div></div></a>
-        <a href="https://github.com/Vishvaleon" target="_blank" class="contact-link"><div class="contact-link-icon">⚡</div><div><div class="contact-link-label">GitHub</div><div class="contact-link-text">github.com/Vishvaleon</div></div></a>
+        <a href="https://www.linkedin.com/in/vishva17/" target="_blank" rel="noopener noreferrer" class="contact-link"><div class="contact-link-icon">💼</div><div><div class="contact-link-label">LinkedIn</div><div class="contact-link-text">linkedin.com/in/vishva17</div></div></a>
+        <a href="https://github.com/Vishvaleon" target="_blank" rel="noopener noreferrer" class="contact-link"><div class="contact-link-icon">⚡</div><div><div class="contact-link-label">GitHub</div><div class="contact-link-text">github.com/Vishvaleon</div></div></a>
       </div>
     </div>
     <div class="reveal-right">
@@ -570,19 +644,20 @@ footer{border-top:1px solid var(--border);padding:2rem 5vw;display:flex;justify-
         <div class="form-group"><label class="form-label">Your Name</label><input type="text" class="form-input" id="contactName" placeholder="Jane Doe"/></div>
         <div class="form-group"><label class="form-label">Email</label><input type="email" class="form-input" id="contactEmail" placeholder="jane@company.com"/></div>
         <div class="form-group"><label class="form-label">Message</label><textarea class="form-textarea" id="contactMsg" placeholder="I'd love to connect about..."></textarea></div>
-        <button class="form-btn" onclick="sendMessage()">Send Message →</button>
+        <button class="form-btn" type="button" onclick="sendMessage()">Compose Email →</button>
+<div id="contactFeedback" class="form-feedback" role="status" aria-live="polite">Opens your email application. Nothing is sent automatically.</div>
       </div>
-      <div class="form-success" id="formSuccess"><div class="form-success-icon">✅</div><div class="form-success-title">Message Sent!</div><div class="form-success-sub">Thanks for reaching out — I'll reply to vishvajames1@gmail.com shortly.</div></div>
+      <div class="form-success" id="formSuccess"><div class="form-success-icon">✅</div><div class="form-success-title">Email Draft Ready</div><div class="form-success-sub">Complete sending in your email app to contact me.</div></div>
     </div>
   </div>
 </section>
 <footer>
   <div class="footer-text">© 2026 Vishva M — Built with <span>♥</span> from Madurai, India.</div>
   <div class="footer-links">
-    <a href="https://github.com/Vishvaleon" target="_blank">GitHub</a>
-    <a href="https://www.linkedin.com/in/vishva17/" target="_blank">LinkedIn</a>
-    <a href="https://leetcode.com/u/zeo17/" target="_blank">LeetCode</a>
-    <a href="https://www.behance.net/gallery/192780411/Beatnook/modules/1090550999" target="_blank">Behance</a>
+    <a href="https://github.com/Vishvaleon" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <a href="https://www.linkedin.com/in/vishva17/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a href="https://leetcode.com/u/zeo17/" target="_blank" rel="noopener noreferrer">LeetCode</a>
+    <a href="https://www.behance.net/gallery/192780411/Beatnook/modules/1090550999" target="_blank" rel="noopener noreferrer">Behance</a>
   </div>
 </footer>
 <script>
@@ -615,7 +690,7 @@ document.querySelectorAll('a,button,.project-card,.ach-card,.tag').forEach(el =>
   el.addEventListener('mouseenter', () => { ring.style.width='52px'; ring.style.height='52px'; ring.style.opacity='0.5'; });
   el.addEventListener('mouseleave', () => { ring.style.width='36px'; ring.style.height='36px'; ring.style.opacity='1'; });
 });
-const roles = ['AI Engineer','LLM Systems Builder','RAG Architecture Designer','MLOps Engineer','Springer Published Author','GenAI Tooling Builder'];
+const roles = ['Fresher Seeking AI Engineer Roles','Generative AI Developer','AI Automation & Workflow Builder','AI Agents & RAG Developer','MLOps & LLM Applications'];
 let ri=0,ci=0,del=false;
 const el = document.getElementById('typed-text');
 function type() {
@@ -903,10 +978,30 @@ function sendMessage(){
   const email=document.getElementById('contactEmail').value.trim();
   const msg=document.getElementById('contactMsg').value.trim();
   if(!name||!email||!msg){alert('Please fill in all fields.');return;}
-  window.location.href='mailto:vishvajames1@gmail.com?subject=Portfolio Contact from '+encodeURIComponent(name)+'&body='+encodeURIComponent(msg+'\n\nFrom: '+name+'\nEmail: '+email);
-  document.getElementById('formWrapper').style.display='none';
-  document.getElementById('formSuccess').style.display='block';
+  const addr=document.getElementById('contactEmail');
+  if(!addr.checkValidity()){addr.reportValidity();return;}
+  const subject='Portfolio Contact from '+name;
+  const body=msg+'\n\nFrom: '+name+'\nEmail: '+email;
+  // This opens the visitor's email app; it does not guarantee delivery.
+  window.location.href='mailto:vishvajames1@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  const feedback=document.getElementById('contactFeedback');
+  if(feedback){feedback.textContent='Your email app should open with a draft. Please press Send there to deliver your message.';}
 }
+
+// Accessibility improvements layered on the original interactions.
+(function(){
+  const navButton=document.querySelector('button.hamburger');
+  const menu=document.getElementById('mobileMenu');
+  if(navButton&&menu){
+    const sync=()=>navButton.setAttribute('aria-expanded',menu.classList.contains('open')?'true':'false');
+    navButton.addEventListener('click',sync);
+    menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',sync));
+  }
+  const motionReduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+  if(motionReduced.matches){
+    document.querySelectorAll('.reveal,.reveal-left,.reveal-right,.stagger-child').forEach(el=>el.classList.add('visible'));
+  }
+})();
 </script>
 </body>
 </html>
